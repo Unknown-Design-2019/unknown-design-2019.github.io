@@ -17,13 +17,13 @@
 
 @font-face {
 font-family:"new-spirit";
-src:url("/unknown-design/fonts/tk_69c2f9.woff2") format("woff2"),url("/unknown-design/fonts/tk_69c2f9.woff2") format("woff"),url("/unknown-design/fonts/tk_69c2f9.woff2") format("opentype");
+src:url("/fonts/tk_69c2f9.woff2") format("woff2"),url("/fonts/tk_69c2f9.woff2") format("woff"),url("/fonts/tk_69c2f9.woff2") format("opentype");
 font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
 }
 
 @font-face {
 font-family:"joly-headline";
-src:url("/unknown-design/fonts/tk_e6294e.woff2") format("woff2"),url("/unknown-design/fonts/tk_e6294e.woff2") format("woff"),url("/unknown-design/fonts/tk_e6294e.woff2") format("opentype");
+src:url("/fonts/tk_e6294e.woff2") format("woff2"),url("/fonts/tk_e6294e.woff2") format("woff"),url("/fonts/tk_e6294e.woff2") format("opentype");
 font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
 }
 
