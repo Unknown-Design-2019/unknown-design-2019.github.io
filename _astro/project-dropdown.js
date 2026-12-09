@@ -27,6 +27,7 @@
     { title: 'Legent Bar', cn: 'Legent Bar', sub: 'Bar · Foshan Chancheng', href: '/story/legent-bar/', img: '/images/projects/legent-bar/01.jpg', date: '2026-11' },
     { title: 'Xiaoxi Jiazuo · Mixc', cn: '小西家作 · 万象城', sub: 'Dessert · Guangzhou Mixc', href: '/story/xiaoxi-mixc/', img: '/images/projects/xiaoxi-mixc/01.jpg', date: '2026-10' },
     { title: 'Erlun Sweetroom', cn: '贰轮甜室 · 顺德', sub: 'Dessert · Foshan Shunde', href: '/story/erlun-sd/', img: '/images/projects/erlun-sd/01.jpg', date: '2026-10' },
+    { title: 'Chu San Dining', cn: '初拾山 · 万象天地', sub: 'Guizhou Cuisine · Foshan MixC World', href: '/story/chushishan-mixc-world/', img: '/images/projects/chushishan-mixc-world/01.jpg', date: '2026-09-28' },
     { title: 'Le Pangzi Pizza', cn: '乐胖子手工pizza', sub: 'Pizzeria · Guilin', href: '/story/lepangzi/', img: '/images/projects/lepangzi/01.jpg', date: '2026-09' },
     { title: 'Xiaoxi Jiazuo · Miaoqian', cn: '小西家作 · 庙前西街', sub: 'Dessert · Guangzhou Miaoqian Xijie', href: '/story/xiaoxi-miaqian/', img: '/images/projects/xiaoxi-miaqian/01.jpg', date: '2026-05' },
     { title: 'Erlun Sweetroom', cn: '贰轮甜室 · 禅城', sub: 'Dessert · Foshan Chancheng', href: '/story/erlun-cc/', img: '/images/projects/erlun-cc/01.jpg', date: '2026-04' },
@@ -109,7 +110,7 @@
   }
 
   /* ---------- 2. homepage stacked folders (latest 5 + All Projects) ---------- */
-  function pd(d) { return d ? String(d).replace('-', '.') : ''; }
+  function pd(d) { return d ? String(d).slice(0, 7).replace('-', '.') : ''; }
   function folderItem(i, bg, href, small, title, date) {
     var c = ' data-astro-cid-hpij2yod';
     return '<li class="item" style="--index:' + i + ';--backgroundColor: #0E0E0D;"' + c + '> ' +
