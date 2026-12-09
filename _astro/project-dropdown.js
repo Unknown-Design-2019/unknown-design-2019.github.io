@@ -23,7 +23,7 @@
 
   /* ===== 项目注册表（新增项目加在这里） ===== */
   var PROJECTS = [
-    { title: 'JMC Garden', cn: 'JMC Garden', sub: 'Restaurant · Foshan Nanhai', href: '/story/jmc-garden/', img: '/images/projects/jmc-garden/01.jpg', date: '2026-11' },
+    { title: 'JMC Garden', cn: 'JMC Garden', sub: 'Restaurant · Foshan Nanhai', href: '/story/jmc-garden/', img: '/images/projects/jmc-garden/v02/01.jpg', date: '2026-11' },
     { title: 'Legent Bar', cn: 'Legent Bar', sub: 'Bar · Foshan Chancheng', href: '/story/legent-bar/', img: '/images/projects/legent-bar/01.jpg', date: '2026-11' },
     { title: 'Xiaoxi Jiazuo · Mixc', cn: '小西家作 · 万象城', sub: 'Dessert · Guangzhou Mixc', href: '/story/xiaoxi-mixc/', img: '/images/projects/xiaoxi-mixc/01.jpg', date: '2026-10' },
     { title: 'Erlun Sweetroom', cn: '贰轮甜室 · 顺德', sub: 'Dessert · Foshan Shunde', href: '/story/erlun-sd/', img: '/images/projects/erlun-sd/01.jpg', date: '2026-10' },
