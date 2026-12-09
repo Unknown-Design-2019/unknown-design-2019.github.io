@@ -23,6 +23,7 @@
 
   /* ===== 项目注册表（新增项目加在这里） ===== */
   var PROJECTS = [
+    { title: 'Collector’s', cn: '收藏家球星卡 · 粤海天地店', sub: 'Design proposal · Guangzhou', href: '/story/collectors-yuehai-tiandi/', img: '/images/projects/collectors-yuehai-tiandi/01.jpg', date: '2026-12' },
     { title: 'JMC Garden', cn: 'JMC Garden', sub: 'Restaurant · Foshan Nanhai', href: '/story/jmc-garden/', img: '/images/projects/jmc-garden/v02/01.jpg', date: '2026-11' },
     { title: 'Legent Bar', cn: 'Legent Bar', sub: 'Bar · Foshan Chancheng', href: '/story/legent-bar/', img: '/images/projects/legent-bar/01.jpg', date: '2026-11' },
     { title: 'Xiaoxi Jiazuo · Mixc', cn: '小西家作 · 万象城', sub: 'Dessert · Guangzhou Mixc', href: '/story/xiaoxi-mixc/', img: '/images/projects/xiaoxi-mixc/01.jpg', date: '2026-10' },
