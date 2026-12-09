@@ -371,20 +371,22 @@ html.ud-motion .ud-ab-mark.is-in .ud-mark__light,html.ud-motion .ud-ab-mark.is-i
 
 .ud-case-photo { min-width: 0; margin: 0; }
 .ud-case-photo img { display: block; width: 100%; height: auto; }
+/* Place project notes in the text sections instead of beneath the photos. */
+main > .story-hero + .fullbleed-image > section,
 .ud-case-caption {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 3px 14px;
-  margin-top: 10px;
-  color: var(--ud-soft);
-  font-size: .75rem;
-  line-height: 1.5;
+  display: none;
 }
-/* The large image can reach the edge; keep its caption on the page margin. */
-@media (min-width: 68.75rem) {
-  .ud-case-editorial [data-layout="layout_c"] .picture-a .ud-case-caption { padding-inline-start: 1.5rem; }
-  .ud-case-editorial [data-layout="layout_d"] .picture-b .ud-case-caption { padding-inline-end: 1.5rem; }
+
+.ud-case-comparison {
+  display: grid;
+  gap: .6em;
+  margin-block-start: 1.1em;
+  padding-inline-start: 1.25em;
+  list-style: decimal;
+  font-size: .875rem;
+  line-height: 1.6;
 }
+.ud-case-comparison [lang="en"] { display: block; }
 .ud-case-quote [lang="en"] {
   margin-block-start: .8em;
   color: var(--ud-soft);
